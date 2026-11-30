@@ -1004,7 +1004,7 @@
     {
       "sourceId": "github:ibhagwan/fzf-lua",
       "version": "main",
-      "commit": "a8312697c30b4d3b110fa3dc56e3699107aed9a0",
+      "commit": "a3b5e6bebcc604d0286fffa1c4eb05b066a2a198",
       "extras": {
         "kind": "neovim-plugin"
       }
@@ -1151,8 +1151,8 @@
     },
     {
       "sourceId": "github:nvim-tree/nvim-tree.lua",
-      "version": "v1.19.0",
-      "commit": "9a2e0006d42f292eb3ade7dfdff201a7429a780c",
+      "version": "v1.20.0",
+      "commit": "d0b8d652d3a776a29b09f9c14f87717e455c52f6",
       "extras": {
         "kind": "neovim-plugin"
       }
@@ -1176,7 +1176,7 @@
     {
       "sourceId": "github:rachartier/tiny-inline-diagnostic.nvim",
       "version": "main",
-      "commit": "46ae9b3c8f3039e96ff4497d190ad0aee091f30d",
+      "commit": "6e8ced487784ddc1e2dabf58a379b3d84b333b16",
       "extras": {
         "kind": "neovim-plugin"
       }
@@ -1384,7 +1384,7 @@
     {
       "sourceId": "github:nvim-mini/mini.files",
       "version": "main",
-      "commit": "52b6a0ff498edd0755c71c3476b30ba07798989a",
+      "commit": "bf671396edd8b462c98044376582bb3a2ce79a80",
       "extras": {
         "kind": "neovim-plugin"
       }
