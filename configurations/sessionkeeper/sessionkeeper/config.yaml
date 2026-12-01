@@ -6,6 +6,20 @@ ui:
     placeholder: "Choose a session"
     group_separator: true
     preview: true
+    keys:
+      quit: ctrl+c
+      close: esc
+      up: [up, ctrl+k, ctrl+p]
+      down: [down, ctrl+j, ctrl+n]
+      open: enter
+      delete: [ctrl+d, delete]
+      rename: ctrl+r
+      new: ctrl+y
+      save: ctrl+s
+      preview: ctrl+o
+      backspace: backspace
+      clear: ctrl+u
+      index: "#"
 sources:
   kitty: { icon: "🟢" }
   config: { icon: "🔧" }
