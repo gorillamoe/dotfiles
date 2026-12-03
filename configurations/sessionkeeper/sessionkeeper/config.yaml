@@ -1,4 +1,29 @@
 ui:
+  colors:
+    accent: "#EE5396"
+    title: "#C49BFF"
+    muted: "#8D8D8D"
+    rule: "#393939"
+    select: "#262626"
+    badge: "#33B1FF"
+    session: "#33B1FF"
+    directory: "#FFD970"
+    active: "#55E07A"
+    duration: "#55E07A"
+    failed: "#FF4D6D"
+    time: "#8D8D8D"
+    text: "#DDE1E6"
+    syntax:
+      command: "#33B1FF"
+      keyword: "#EE5396"
+      flag: "#FFB655"
+      string: "#55E07A"
+      comment: "#8D8D8D"
+      operator: "#FF7EB6"
+      variable: "#C49BFF"
+      path: "#78C6FF"
+      number: "#FFD970"
+      argument: "#DDE1E6"
   tui:
     show_icons: true
     show_windows: true
@@ -12,14 +37,15 @@ ui:
       up: [up, ctrl+k, ctrl+p]
       down: [down, ctrl+j, ctrl+n]
       open: enter
-      delete: [ctrl+d, delete]
+      delete: [ctrl+x, delete]
       rename: ctrl+r
       new: ctrl+y
       save: ctrl+s
       preview: ctrl+o
-      backspace: backspace
-      clear: ctrl+u
-      index: "#"
+      index: shift+g
+      readline:
+        backward-delete-char: backspace
+        unix-line-discard: ctrl+u
 sources:
   kitty: { icon: "🟢" }
   config: { icon: "🔧" }
